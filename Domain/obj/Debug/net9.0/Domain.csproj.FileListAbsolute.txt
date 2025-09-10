@@ -1,0 +1,11 @@
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\bin\Debug\net9.0\Domain.dll
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.dll
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\ref\Domain.dll
