@@ -11,7 +11,7 @@ public class Companies : BaseEntity<string>
     public string? City_Id { get; set; } = default!;
     public int Audience_Id { get; set; }
     public string? Cellphone { get; set; } = default!;
-    public Email? Email { get; set; }
+    public string? Email { get; set; }
     public CitiesOrMunicipalities? CityOrMunicipality { get; set; }
     public TypesIdentifications? TypeIdentification { get; set; }
     public Categories? Category { get; set; }

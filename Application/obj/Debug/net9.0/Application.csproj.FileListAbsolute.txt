@@ -13,3 +13,4 @@ C:\Proyectos visual\Entity\ModelPlatProducts\Application\obj\Debug\net9.0\Applic
 C:\Proyectos visual\Entity\ModelPlatProducts\Application\obj\Debug\net9.0\refint\Application.dll
 C:\Proyectos visual\Entity\ModelPlatProducts\Application\obj\Debug\net9.0\Application.pdb
 C:\Proyectos visual\Entity\ModelPlatProducts\Application\obj\Debug\net9.0\ref\Application.dll
+C:\Proyectos visual\Entity\ModelPlatProducts\Application\obj\Debug\net9.0\Application.sourcelink.json

@@ -9,3 +9,4 @@ C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.dll
 C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\refint\Domain.dll
 C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.pdb
 C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\ref\Domain.dll
+C:\Proyectos visual\Entity\ModelPlatProducts\Domain\obj\Debug\net9.0\Domain.sourcelink.json
