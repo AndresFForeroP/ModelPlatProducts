@@ -2,7 +2,7 @@ using System;
 
 namespace Domain.Entities;
 
-public class Rates
+public class Rates : BaseEntity<int>
 {
     public int Customer_Id { get; set; }
     public int Company_Id { get; set; }

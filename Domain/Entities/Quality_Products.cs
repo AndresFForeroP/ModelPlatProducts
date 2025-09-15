@@ -2,7 +2,7 @@ using System;
 
 namespace Domain.Entities;
 
-public class Quality_Products
+public class Quality_Products : BaseEntity<int>
 {
     public int Product_id { get; set; }
     public int Customer_id { get; set; }
